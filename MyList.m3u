@@ -10897,3 +10897,29 @@ https://ssai.adstudio.runn.media/manifest/live/nhstudioz/blyflx/airtel/master.m3
 https://dai.google.com/ssai/event/4gbt8N3cTWiQUp2hCRg3og/master.m3u8
 #EXTINF:-1 tvg-id="animalplanet.ca" tvg-logo="https://relaxes.xyz:8443/images/94d444633e1a3c2b5a566695505e3280.png" group-title="Airtel Xtream",Colors kannada
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/chunklist_b2628000.m3u8
+#EXTINF:-1 group-title="Airtel Xtream",Kannada Shine TV
+https://cloud.dndcommunication.in/shinekannada/shinekannada/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Airtel Xtream",Kannada Republic
+https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8
+#EXTINF:-1 group-title="Airtel Xtream",Kannada MM Tv
+https://account19.livebox.co.in/mmtvhls/live.m3u8
+#EXTINF:-1 group-title="Airtel Xtream",Kannada Colors Kannada
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/chunklist_b896000.m3u8
+#EXTINF:-1 group-title="Airtel Xtream",Kannada Colors Super
+https://da86m1sqpm3o0.cloudfront.net/260723/smil:colorssuper1.smil/master.m3u8
+#EXTINF:-1 group-title="Airtel Xtream",Kannada Colors Movies
+https://yupp-geo-us.keralive.workers.dev/020424/colorskannadaus_1800/chunklist.m3u8
+#EXTINF:-1 group-title="Airtel Xtream",Kannada Swasthi Kannada
+https://mumbai-edge.smartplaytv.in/swastik/index.m3u8
+#EXTINF:-1 group-title="Airtel Xtream",Kannada Kalki TV 
+https://mumbai-edge.smartplaytv.in/kalki/index.m3u8
+#EXTINF:-1 group-title="Airtel Xtream",Kannada Amoga TV 
+https://mumbai-edge.smartplaytv.in/amogha/index.m3u8
+#EXTINF:-1 group-title="Airtel Xtream",Kannada Nam TV 
+https://mumbai-edge.smartplaytv.in/namcity1/index.m3u8
+#EXTINF:-1 group-title="Airtel Xtream",Kannada Raj Music
+https://samitaorigin.tangotv.in/RAJMUSIXKANDA/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="Airtel Xtream",Kannada Nandi TV
+https://vvsolutions-server11.in/nanditv_10/video.m3u8
+#EXTINF:-1 group-title="Airtel Xtream",Kannada Hoysala TV
+https://mumbai-edge.smartplaytv.in/Hoysala/index.m3u8
