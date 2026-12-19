@@ -8765,6 +8765,11 @@ http://stream8k.store/live/4Q9TU3D/9LHHFDD/1019695.m3u8
 http://stream8k.store/live/4Q9TU3D/9LHHFDD/1019694.m3u8
 #EXTINF:-1 group-title="Airtel Xtream",Suvarna HD
 http://stream8k.store/live/4Q9TU3D/9LHHFDD/34543.m3u8
+#EXTINF:-1 tvg-id="RajMusixKannada.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/raj-musix-kannada.png" group-title="Airtel Xtream",Raj Musix Kannada
+https://mumt01.tangotv.in/O5aw8Zn3RAJMUSIXKANDA/index.m3u8
+#EXTINF:-1 tvg-id="ColorsKannada.in@SD" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/colors-kannada.png" group-title="Airtel Xtream",Colors Kannada
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8
+
 #EXTINF:-1 group-title="24/7 ENGLISH MOVIES",24/7 DRUG WARS
 http://nocable.cc:8080/live/6241220338/cliff@firebroker.net/325106
 #EXTINF:-1 group-title="24/7 ENGLISH MOVIES",24/7 ROBOT CHICKEN
